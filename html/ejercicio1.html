@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Wilson Castro Garcia">
+    <title>Ejercicio#1</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500&display=swap"
+        rel="stylesheet">
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --bg: #d5cec3;
+            --card: #ffffff;
+            --accent: #f0c800;
+            --text-dark: #1a1a1a;
+            --text-mid: #555;
+            --text-soft: #999;
+            --radius: 14px;
+        }
+
+        body {
+            background: var(--bg);
+            font-family: 'DM Sans', sans-serif;
+            padding: 50px 30px 60px;
+        }
+
+
+        .hero {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(22px, 4vw, 32px);
+            color: var(--text-dark);
+            line-height: 1.3;
+            margin-bottom: 10px;
+        }
+
+        .hero span {
+            color: var(--text-mid);
+            font-size: 13px;
+            line-height: 1.7;
+            display: block;
+        }
+
+
+        .galeria {
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+            max-width: 900px;
+            margin: 0 auto 14px;
+        }
+
+        .item {
+            width: 130px;
+            flex-shrink: 0;
+        }
+
+        .item.offset {
+            margin-top: 32px;
+        }
+
+        .card {
+            background: var(--card);
+            border-radius: var(--radius);
+            overflow: hidden;
+            height: 190px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, .07);
+            transition: transform .2s ease, box-shadow .2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+        }
+
+        .meta {
+            padding: 8px 10px 6px;
+        }
+
+        .meta .tipo {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .meta .total {
+            font-size: 10px;
+            color: var(--text-soft);
+            margin-top: 2px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            display: block;
+            border-radius: 0 0 var(--radius) var(--radius);
+        }
+
+
+        .marca {
+            text-align: center;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: .12em;
+            color: var(--text-mid);
+            margin: 28px 0 22px;
+            text-transform: uppercase;
+        }
+
+        .cta {
+            text-align: center;
+        }
+
+        .cta button {
+            background: var(--accent);
+            font-size: 15px;
+            font-weight: 700;
+            padding: 15px 60px;
+            border: none;
+            border-radius: 50px;
+            width: 70%;
+            max-width: 90%;
+        }
+
+        .cta button:hover {
+            filter: brightness(1.08);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="hero">
+        <h1>Design Assets Used by World-Class Designers</h1>
+        <span>20M+ Premium Assets — Mockups, Fonts, Videos & More · Unlimited Downloads</span>
+        <span>Lifetime Commercial License from just $16.50/month</span>
+    </header>
+
+
+    <div class="galeria">
+        <div class="item">
+            <div class="card">
+                <div class="meta">
+                    <p class="tipo">Stock Video</p>
+                    <p class="total">3.2M+</p>
+                </div>
+                <img src="../recursos/imagenes/5-TECNOLOGIAS.png" alt="Stock Video">
+            </div>
+        </div>
+        <div class="item offset">
+            <div class="card">
+                <div class="meta">
+                    <p class="tipo">Video Templates</p>
+                    <p class="total">500,000+</p>
+                </div>
+                <img src="../recursos/imagenes/B-MK_02_2121x.progressive.webp" alt="Video Templates">
+            </div>
+        </div>
+        <div class="item">
+            <div class="card">
+                <div class="meta">
+                    <p class="tipo">Stock Photos</p>
+                    <p class="total">1.2M+</p>
+                </div>
+                <img src="../recursos/imagenes/Imagen-SIMPOSIUM.webp" alt="Stock Photos">
+            </div>
+        </div>
+        <div class="item offset">
+            <div class="card">
+                <div class="meta">
+                    <p class="tipo">Royalty-Free Music</p>
+                    <p class="total">140,000+</p>
+                </div>
+                <img src="../recursos/imagenes/inteligencia-artificial.jpg" alt="Music">
+            </div>
+        </div>
+        <div class="item">
+            <div class="card">
+                <div class="meta">
+                    <p class="tipo">Sound Effects</p>
+                    <p class="total">750,000+</p>
+                </div>
+                <img src="../recursos/imagenes/pag_26a.png" alt="Sound Effects">
+            </div>
+        </div>
+        <div class="item offset">
+            <div class="card">
+                <div class="meta">
+                    <p class="tipo">Graphic Templates</p>
+                    <p class="total">300,000+</p>
+                </div>
+                <img src="../recursos/imagenes/tecnologia-.webp" alt="Graphic Templates">
+            </div>
+        </div>
+    </div>
+
+
+    <div class="galeria">
+        <div class="item">
+            <div class="card">
+                <div class="meta">
+                    <p class="tipo">Fonts</p>
+                    <p class="total">57,000+</p>
+                </div>
+                <img src="../recursos/imagenes/98.webp" alt="Fonts">
+            </div>
+        </div>
+        <div class="item offset">
+            <div class="card">
+                <div class="meta">
+                    <p class="tipo">Graphics</p>
+                    <p class="total">340,000+</p>
+                </div>
+                <img src="../recursos/imagenes/tecnologia1.jpg" alt="Graphics">
+            </div>
+        </div>
+        <div class="item">
+            <div class="card">
+                <div class="meta">
+                    <p class="tipo">3D </p>
+                    <p class="total">200,000+</p>
+                </div>
+                <img src="../recursos/imagenes/pphoto-6997.jpg" alt="3D">
+            </div>
+        </div>
+        <div class="item offset">
+            <div class="card">
+                <div class="meta">
+                    <p class="tipo">Add-ons</p>
+                    <p class="total">69,000+</p>
+                </div>
+                <img src="../recursos/imagenes/d147706d63bfa1a78b0df18286533c1f.jpg" alt="Add-ons">
+            </div>
+        </div>
+        <div class="item">
+            <div class="card">
+                <div class="meta">
+                    <p class="tipo">Presentations <br>
+                    <p class="tipo">Templates</p>
+                    </p>
+                    <p class="total">36,000+</p>
+                </div>
+                <img src="../recursos/imagenes/depositphotos_13383349-stock-photo-future-technology-touch-button-inerface.jpg"
+                    alt="Presentations">
+            </div>
+        </div>
+        <div class="item offset">
+            <div class="card">
+                <div class="meta">
+                    <p class="tipo">All Categories</p>
+                    <p class="total">20M+</p>
+                </div>
+                <img src="../recursos/imagenes/post_thumbnail-4efabca9bd56b38edc0058c4ba006481-1000x667.webp"
+                    alt="All Categories">
+            </div>
+        </div>
+    </div>
+
+    <p class="marca">Trusted by Top Brands</p>
+
+    <div class="cta">
+        <button>Show More →</button>
+    </div>
+
+    <a href="../index.html">Volver al Inicio</a>
+
+</body>
+
+</html>

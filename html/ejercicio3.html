@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Wilson Castro Garcia">
+    <title>Ejercicio#3</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f0ece6;
+            --surface: #faf8f5;
+            --border: #ddd8d0;
+            --text: #2a2520;
+            --muted: #8a8078;
+            --accent: #c06a3a;
+            --radius: 4px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: var(--bg);
+            font-family: 'DM Sans', sans-serif;
+            color: var(--text);
+        }
+
+        .wrapper {
+            max-width: 990px;
+            margin: 0 auto;
+            background: var(--surface);
+            box-shadow: 0 4px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 28px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .brand {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 22px;
+            color: var(--text);
+            letter-spacing: -0.3px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-size: 11.5px;
+            font-weight: 500;
+            color: var(--muted);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+
+        .hero {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 14px;
+            padding: 18px 28px;
+        }
+
+        .hero-img {
+            height: 210px;
+            background: var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+
+        .hero-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .gallery-panel {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .gallery-label {
+            font-size: 10px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--muted);
+        }
+
+        .thumb-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 5px;
+            flex: 1;
+        }
+
+        .thumb {
+            aspect-ratio: 1;
+            background: var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+
+        .thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+
+        }
+
+
+
+
+        .portfolio {
+            padding: 6px 28px 18px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 15px;
+            margin-bottom: 12px;
+            color: var(--text);
+        }
+
+        .work-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+        }
+
+        .work-item {
+            border-radius: var(--radius);
+            overflow: hidden;
+            aspect-ratio: 16/7;
+            background: var(--border);
+        }
+
+        .work-item img {
+            width: 100%;
+            height: 100%;
+            display: block;
+
+        }
+
+
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            padding: 18px 28px;
+            border-top: 1px solid var(--border);
+        }
+
+        .col-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .col-body {
+            font-size: 11.5px;
+            color: var(--muted);
+            line-height: 1.75;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrapper">
+
+        <nav>
+            <span class="brand">FrameWork</span>
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Portfolio</a>
+                <a href="#">Blog</a>
+                <a href="#">Contact</a>
+            </div>
+        </nav>
+
+        <div class="hero">
+            <div class="hero-img">
+                <img src="../recursos/imagenes/tecnologia1.jpg" alt="Featured work">
+            </div>
+            <div class="gallery-panel">
+                <span class="gallery-label">Latest from the gallery</span>
+                <div class="thumb-grid">
+                    <div class="thumb"><img src="../recursos/imagenes/5-TECNOLOGIAS.png" alt=""></div>
+                    <div class="thumb"><img src="../recursos/imagenes/98.webp" alt=""></div>
+                    <div class="thumb"><img src="../recursos/imagenes/B-MK_02_2121x.progressive.webp" alt=""></div>
+                    <div class="thumb"><img src="../recursos/imagenes/d147706d63bfa1a78b0df18286533c1f.jpg" alt="">
+                    </div>
+                    <div class="thumb"><img
+                            src="../recursos/imagenes/depositphotos_13383349-stock-photo-future-technology-touch-button-inerface.jpg"
+                            alt=""></div>
+                    <div class="thumb"><img
+                            src="../recursos/imagenes/digital-transformation-technology-strategy-iot-internet-of-things-transformation-of-ideas-and-the-adoption-of-technology-in-business-in-the-digital-age-enhancing.jpg"
+                            alt=""></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="portfolio">
+            <p class="section-title">Our Best Work</p>
+            <div class="work-grid">
+                <div class="work-item"><img src="../recursos/imagenes/Imagen-SIMPOSIUM.webp" alt=""></div>
+                <div class="work-item"><img src="../recursos/imagenes/inteligencia-artificial.jpg" alt=""></div>
+                <div class="work-item"><img src="../recursos/imagenes/pag_26a.png" alt=""></div>
+                <div class="work-item"><img
+                        src="../recursos/imagenes/post_thumbnail-4efabca9bd56b38edc0058c4ba006481-1000x667.webp" alt="">
+                </div>
+                <div class="work-item"><img src="../recursos/imagenes/pphoto-6997.jpg" alt=""></div>
+                <div class="work-item"><img src="../recursos/imagenes/tecnologia-.webp" alt=""></div>
+            </div>
+        </div>
+
+        <div class="about-grid">
+            <div>
+                <p class="col-title">What We Do</p>
+                <p class="col-body">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Hic cumque amet eveniet eaque quo quidem
+                    non deserunt esse. Provident repudiandae voluptate maxime impedit illum aspernatur expedita eveniet
+                    neque magni.
+                    <a href="#">See more </a>
+                </p>
+            </div>
+            <div>
+                <p class="col-title">Get in Touch</p>
+                <p class="col-body">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque exercitationem repudiandae ratione
+                    eos ab recusandae quam? Provident consequuntur animi cumque vel amet nam blanditiis incidunt
+                    laboriosam atque.
+                    <a href="#">See more</a>
+                </p>
+            </div>
+        </div>
+        <a href="../index.html">Volver al inicio</a>
+
+
+</body>
+
+</html>
